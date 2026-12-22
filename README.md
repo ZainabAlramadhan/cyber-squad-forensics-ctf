@@ -23,6 +23,8 @@ Each challenge drops the player into a case: a student tampering with an exam se
 
 Every challenge folder has the scenario, the skills it tests, how the evidence was built, and a full step-by-step solution. **Solutions are hidden behind spoiler sections**, so you can try each challenge first.
 
+**New to forensics?** Start with challenges 1 and 3, which are rated Easy.
+
 ## Skills Covered
 
 - **Disk and file system forensics:** working with forensic images, deleted files, the Recycle Bin, recent documents, and Linux system folders
