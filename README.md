@@ -84,7 +84,7 @@ cyber-squad-forensics-ctf/
 
 ## Team
 
-Built by **Cyber Squad**, a team of four Cybersecurity and Digital Forensics students at Imam Abdulrahman Bin Faisal University.
+Built by **Cyber Squad**, a team of four Cybersecurity and Digital Forensics students at Imam Abdulrahman Bin Faisal University. Repository maintained by [Zainab Ali Alramadhan](https://github.com/ZainabAlramadhan).
 
 ## Disclaimer
 
